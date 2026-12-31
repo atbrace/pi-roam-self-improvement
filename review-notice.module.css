@@ -1,0 +1,9 @@
+/* The review notice wraps instead of ending in an ellipsis: a review can touch several things (a skill and two memory
+ * entries); Elanor's label truncates one line. */
+.notice > .label {
+	overflow: visible;
+	text-align: center;
+	text-overflow: clip;
+	white-space: normal;
+	overflow-wrap: anywhere;
+}

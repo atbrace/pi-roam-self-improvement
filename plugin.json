@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "pi-roam-self-improvement",
+	"version": "0.5.0",
+	"title": "Self-improvement",
+	"description": "Lets agents learn as they work: they write their own skills, keep workspace and device memory, review what they learned after a run, and archive skills left unchanged.",
+	"icon": "auto_awesome",
+	"requires": ["pi.harness"]
+}

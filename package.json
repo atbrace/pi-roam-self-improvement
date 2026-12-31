@@ -1,0 +1,44 @@
+{
+	"name": "@atbrace/pi-roam-self-improvement",
+	"version": "0.5.0",
+	"description": "Lets agents learn as they work: they write their own skills, keep workspace and device memory, review what they learned after a run, and archive skills left unchanged.",
+	"keywords": [
+		"pi-roam-plugin",
+		"self-improvement",
+		"skills",
+		"memory",
+		"agent"
+	],
+	"license": "MIT",
+	"author": "Austin Brace <atbrace@users.noreply.github.com>",
+	"homepage": "https://github.com/atbrace/pi-roam-self-improvement#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/atbrace/pi-roam-self-improvement.git"
+	},
+	"bugs": {
+		"url": "https://github.com/atbrace/pi-roam-self-improvement/issues"
+	},
+	"type": "module",
+	"exports": {
+		"./contract": "./contract.ts"
+	},
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.12.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "1.12.0",
+		"@biomejs/biome": "2.3.5",
+		"@testing-library/dom": "10.4.2",
+		"@types/node": "22.19.19",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check .",
+		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=120000 \"test/*.test.ts\""
+	}
+}
