@@ -24,7 +24,7 @@ import {
 	CuratorHours,
 	Disabled,
 	Interval,
-	MemoryEdited,
+	type MemoryEdited,
 	MemoryFor,
 	type MemoryOpInput,
 	SelfImprovementMemoryId,
