@@ -3,7 +3,6 @@
 // conversation at the point before that run's first entry and prompts the fork to review what it learned.
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, it } from "node:test";
-import { ROOT } from "./staged.ts";
 import { BACKGROUND_CONTEXT as context } from "@earendil-works/pi-roam/v1";
 import {
 	TEST_MODEL_PROVIDER,
@@ -16,7 +15,7 @@ import { type ConversationId, fauxAssistantMessage, fauxText } from "@earendil-w
 import { REVIEW_PROMPT } from "../background.ts";
 import { DEFAULT_INTERVAL, ReviewNotice } from "../contract.ts";
 import { noteReviewActions, publishReviewNotice } from "../review-notice.ts";
-
+import { ROOT } from "./staged.ts";
 
 let t: TestServer;
 let h: TestHarness;

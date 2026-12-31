@@ -2,13 +2,12 @@
 // Person at Editor (Edit); a Viewer reads them and can't change them.
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, it } from "node:test";
-import { ROOT } from "./staged.ts";
 import { BACKGROUND_CONTEXT as context, until } from "@earendil-works/pi-roam/v1";
 import { ids, type KindServer, kindServer, within } from "@earendil-works/pi-roam/v1/testing";
 import { DEFAULT_INTERVAL, SelfImprovementToolsKind } from "../contract.ts";
 import { selfImprovementPlugin } from "../plugin.ts";
 import skillsServer from "../server.ts";
-
+import { ROOT } from "./staged.ts";
 
 let k: KindServer<typeof SelfImprovementToolsKind>;
 beforeEach(async () => {

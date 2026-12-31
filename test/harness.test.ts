@@ -3,7 +3,6 @@
 // skill-manage.test.ts; the harness's session works nowhere, so the tool refuses for want of an environment.)
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, it } from "node:test";
-import { ROOT } from "./staged.ts";
 import { BACKGROUND_CONTEXT as context } from "@earendil-works/pi-roam/v1";
 import {
 	TEST_MODEL_PROVIDER,
@@ -13,7 +12,7 @@ import {
 	testServer,
 } from "@earendil-works/pi-roam/v1/testing";
 import { fauxAssistantMessage, fauxText, fauxToolCall } from "@earendil-works/pi-roam/v1/worker";
-
+import { ROOT } from "./staged.ts";
 
 let t: TestServer;
 let h: TestHarness;
