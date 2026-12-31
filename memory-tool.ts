@@ -110,7 +110,7 @@ async function editWorkspace(scope: MemoryScope, ops: readonly MemoryOp[], api: 
 		const asked = await ctx.get(MemoryFor, { workspace });
 		const { memory } = await asked.ensure({}, ctx);
 		const ref = await getThingWith(SelfImprovementMemoryKind, memory, "write", ctx);
-		return await ref.edit({ ops }, ctx);
+		return await ref.edit({ ops: [...ops] }, ctx);
 	}, context);
 	if (!edited.ok) return refuse(scope, edited.entries, edited.error ?? "the edit was refused");
 	const actions = edited.applied.map((op) => memoryAction(scope, op));
