@@ -7,7 +7,7 @@ import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, it } from "node:test";
-import { fileURLToPath } from "node:url";
+import { ROOT } from "./staged.ts";
 import { BACKGROUND_CONTEXT as context } from "@earendil-works/pi-roam/v1";
 import {
 	TEST_MODEL_PROVIDER,
@@ -19,7 +19,6 @@ import {
 import { fauxAssistantMessage, fauxText, NodeExecutionEnv, type PromptInput } from "@earendil-works/pi-roam/v1/worker";
 import { memorySection } from "../memory-section.ts";
 
-const ROOT = fileURLToPath(new URL("../", import.meta.url));
 
 let home: string;
 let realHome: string | undefined;
